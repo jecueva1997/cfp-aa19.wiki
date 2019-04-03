@@ -6,6 +6,8 @@
 ### 4. Seguidamente para trabajar en el repositorio, debemos dar click en clone or dowland y copiar el url para clonar la carpeta en el ordenador.
 ### 5. Crear una carpeta en cualquier parte del ordenador, ubicarse en ella y dar click derecho, escoger la opción Git Bash Here
 ### 6. Ya dentro de la consola de Git Bash Here, poner el comando git clono seguidamente pegar el url dado
-
-
+### 7. El comando git add . le servira para añadir un archivo
+### 8. El comando git commit -a -m "mensaje" le servira para añadir un mensaje 
+### 9. El comando git push le ayudara a subur la información en su proyecto
+### 10. El comando 
  
